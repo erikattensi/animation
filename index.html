@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desktop</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .desktop {
+      width: 100%;
+      height: 100%;
+      background: #808080;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding: 24px;
+    }
+
+    .media {
+      height: 90vh;
+      max-height: 900px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .media img,
+    .media video {
+      display: block;
+      height: 100%;
+      width: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="desktop">
+    <div class="media">
+      <img src="assets/screen1.png" alt="Reviving a cold lead">
+    </div>
+    <div class="media">
+      <video src="assets/screen-recording-middle.mov" controls autoplay loop muted playsinline></video>
+    </div>
+    <div class="media">
+      <video src="assets/screen-recording.mov" controls autoplay loop muted playsinline></video>
+    </div>
+  </div>
+</body>
+</html>
